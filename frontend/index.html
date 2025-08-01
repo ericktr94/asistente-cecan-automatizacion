@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+ <html lang="es">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Asistente de Catalogación Archivística</title>
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+     <div class="container">
+         <header>
+             <h1>Asistente de Catalogación Archivística (PoC)</h1>
+             <p>Introduce los datos del documento para recibir una sugerencia de clasificación.</p>
+         </header>
+         <main>
+             <form id="form-clasificacion">
+                 <div class="form-group">
+                     <label for="asunto">Asunto:</label>
+                     <input type="text" id="asunto" required placeholder="Ej: Solicitud de apoyo para exposición de pintura">
+                 </div>
+                 <div class="form-group">
+                     <label for="remitente">Remitente:</label>
+                     <input type="text" id="remitente" placeholder="Ej: Museo de Arte Moderno">
+                 </div>
+                 <div class="form-group">
+                     <label for="observaciones">Observaciones:</label>
+                     <textarea id="observaciones" rows="3" placeholder="Ej: Documento urgente, requiere respuesta esta semana."></textarea>
+                 </div>
+                 <button type="submit" id="btn-clasificar">Clasificar Documento</button>
+             </form>
+             <div id="resultado-container" class="hidden" aria-live="polite">
+                 <h2>Sugerencia de Clasificación</h2>
+                 <div id="spinner" class="spinner hidden"></div>
+                 <div id="resultado-contenido"></div>
+             </div>
+              <div id="error-container" class="hidden error-message" aria-live="assertive"></div>
+         </main>
+     </div>
+     <script src="app.js"></script>
+ </body>
+ </html>

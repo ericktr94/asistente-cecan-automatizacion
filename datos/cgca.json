@@ -1,0 +1,1206 @@
+[
+  {
+    "seccion_codigo": "1C",
+    "seccion_nombre": "ASUNTOS JURÍDICOS",
+    "series": [
+      {
+        "codigo": "1C.1",
+        "nombre": "Disposiciones en materia de asuntos jurídicos"
+      },
+      {
+        "codigo": "1C.2",
+        "nombre": "Consultas, asesorías y/o apoyo técnico-jurídico"
+      },
+      {
+        "codigo": "1C.3",
+        "nombre": "Elaboración de instrumentos jurídicos"
+      },
+      {
+        "codigo": "1C.3.1",
+        "nombre": "Acuerdos"
+      },
+      {
+        "codigo": "1C.3.2",
+        "nombre": "Convocatorias"
+      },
+      {
+        "codigo": "1C.3.3",
+        "nombre": "Convenios"
+      },
+      {
+        "codigo": "1C.3.4",
+        "nombre": "Contratos"
+      },
+      {
+        "codigo": "1C.4",
+        "nombre": "Nombramientos y designaciones"
+      },
+      {
+        "codigo": "1C.4.1",
+        "nombre": "Nombramientos"
+      },
+      {
+        "codigo": "1C.4.2",
+        "nombre": "Ratificaciones"
+      },
+      {
+        "codigo": "1C.4.3",
+        "nombre": "Designaciones, representaciones y suplencias"
+      },
+      {
+        "codigo": "1C.5",
+        "nombre": "Actas administrativa"
+      },
+      {
+        "codigo": "1C.5.1",
+        "nombre": "Circunstanciada de hechos"
+      },
+      {
+        "codigo": "1C.5.2",
+        "nombre": "Dictaminarían de Premios"
+      },
+      {
+        "codigo": "1C.5.3",
+        "nombre": "Recisión laboral"
+      },
+      {
+        "codigo": "1C.5.4",
+        "nombre": "Generales"
+      },
+      {
+        "codigo": "1C.6",
+        "nombre": "Procedimientos administrativos"
+      },
+      {
+        "codigo": "1C.7",
+        "nombre": "Programas y proyectos en materia de asuntos jurídicos"
+      },
+      {
+        "codigo": "1C.8",
+        "nombre": "Procedimientos jurídicos"
+      },
+      {
+        "codigo": "1C.8.1",
+        "nombre": "civiles"
+      },
+      {
+        "codigo": "1C.8.2",
+        "nombre": "penales"
+      },
+      {
+        "codigo": "1C.8.3",
+        "nombre": "Mercantiles"
+      },
+      {
+        "codigo": "1C.8.4",
+        "nombre": "contencioso-administrativos"
+      },
+      {
+        "codigo": "1C.8.5",
+        "nombre": "Laborales"
+      },
+      {
+        "codigo": "1C.9",
+        "nombre": "Amparos"
+      },
+      {
+        "codigo": "1C.10",
+        "nombre": "Notificaciones judiciales"
+      },
+      {
+        "codigo": "1C.11",
+        "nombre": "Derechos humanos"
+      },
+      {
+        "codigo": "1C.12",
+        "nombre": "Estudios, análisis y actualización de instrumentos normativos"
+      },
+      {
+        "codigo": "1C.12.1",
+        "nombre": "Leyes"
+      },
+      {
+        "codigo": "1C.12.2",
+        "nombre": "Reglamentos"
+      },
+      {
+        "codigo": "1C.12.3",
+        "nombre": "Decretos Administrativos"
+      },
+      {
+        "codigo": "1C.12.4",
+        "nombre": "Acuerdos Administrativos"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "1S",
+    "seccion_nombre": "GESTION CULTURAL",
+    "series": [
+      {
+        "codigo": "1S.1",
+        "nombre": "Eventos Culturales y Artísticos"
+      },
+      {
+        "codigo": "1S.1.1",
+        "nombre": "Centro de Arte Contemporáneo Emilia Ortiz"
+      },
+      {
+        "codigo": "1S.1.2",
+        "nombre": "Centro Cultural en Bellavista"
+      },
+      {
+        "codigo": "1S.1.3",
+        "nombre": "Museo de los Cinco Pueblos"
+      },
+      {
+        "codigo": "1S.1.4",
+        "nombre": "Casa Museo Juan Escutia"
+      },
+      {
+        "codigo": "1S.1.5",
+        "nombre": "Casa Museo Amado Nervo"
+      },
+      {
+        "codigo": "1S.1.6",
+        "nombre": "Biblioteca Pública Estatal José Solón Arguello Escobar"
+      },
+      {
+        "codigo": "1S.1.7",
+        "nombre": "Teatro Miguel Alemán"
+      },
+      {
+        "codigo": "1S.1.8",
+        "nombre": "Museo del Origen de Mexcaltitán"
+      },
+      {
+        "codigo": "1S.1.9",
+        "nombre": "Centros Escolares"
+      },
+      {
+        "codigo": "1S.1.10",
+        "nombre": "Espacios externos de CECAN"
+      },
+      {
+        "codigo": "1S.2",
+        "nombre": "Eventos externos"
+      },
+      {
+        "codigo": "1S.2.1",
+        "nombre": "Arrendamientos"
+      },
+      {
+        "codigo": "1S.2.2",
+        "nombre": "Condonaciones"
+      },
+      {
+        "codigo": "1S.3",
+        "nombre": "Grupos Representativos"
+      },
+      {
+        "codigo": "1S.3.1",
+        "nombre": "Invitaciones"
+      },
+      {
+        "codigo": "1S.4",
+        "nombre": "Asuntos Escolares"
+      },
+      {
+        "codigo": "1S.4.1",
+        "nombre": "Escuela Estatal de Bellas Artes"
+      },
+      {
+        "codigo": "1S.4.2",
+        "nombre": "Escuela Superior de Música"
+      },
+      {
+        "codigo": "1S.4.3",
+        "nombre": "Escuela para instructores de Música Siglo XXI"
+      },
+      {
+        "codigo": "1S.4.4",
+        "nombre": "Centro de Educación Artística (CEDART) Amado Nervo"
+      },
+      {
+        "codigo": "1S.4.5",
+        "nombre": "Escuela de Artes de Bellavista"
+      },
+      {
+        "codigo": "1S.5",
+        "nombre": "Inventario de Centros y Espacios Culturales"
+      },
+      {
+        "codigo": "1S.5.1",
+        "nombre": "Equipo y mobiliario"
+      },
+      {
+        "codigo": "1S.5.2",
+        "nombre": "Material histórico en exposiciones"
+      },
+      {
+        "codigo": "1S.5.3",
+        "nombre": "Catálogo de Obras de arte y colecciones"
+      },
+      {
+        "codigo": "1S.6",
+        "nombre": "Movilidad Artística"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "2S",
+    "seccion_nombre": "FESTIVAL CULTURAL AMADO NERVO",
+    "series": [
+      {
+        "codigo": "2S.1",
+        "nombre": "Eventos Artísticos del FCAN"
+      },
+      {
+        "codigo": "2S.2",
+        "nombre": "Premios, Medallas y Convocatorias del FCAN"
+      },
+      {
+        "codigo": "2S.3",
+        "nombre": "Eventos de innovación y Multimedia del FCAN"
+      },
+      {
+        "codigo": "2S.4",
+        "nombre": "Actividades Formativas del FCAN"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "3S",
+    "seccion_nombre": "PATRIMONIO CULTURAL",
+    "series": [
+      {
+        "codigo": "3S.1",
+        "nombre": "Mantenimiento y Valoración de Inmuebles de CECAN"
+      },
+      {
+        "codigo": "3S.1.1",
+        "nombre": "Centro de Arte Contemporáneo Emilia Ortiz"
+      },
+      {
+        "codigo": "3S.1.2",
+        "nombre": "Centro Cultural en Bellavista"
+      },
+      {
+        "codigo": "3S.1.3",
+        "nombre": "Museo de los Cinco Pueblos"
+      },
+      {
+        "codigo": "3S.1.4",
+        "nombre": "Casa Museo Juan Escutia"
+      },
+      {
+        "codigo": "3S.1.5",
+        "nombre": "Casa Museo Amado Nervo"
+      },
+      {
+        "codigo": "3S.1.6",
+        "nombre": "Biblioteca Pública Estatal José Solón Arguello Escobar"
+      },
+      {
+        "codigo": "3S.1.7",
+        "nombre": "Teatro Miguel Alemán"
+      },
+      {
+        "codigo": "3S.1.8",
+        "nombre": "Museo del Origen de Mexcaltitán"
+      },
+      {
+        "codigo": "3S.1.9",
+        "nombre": "Escuela Estatal de Bellas Artes"
+      },
+      {
+        "codigo": "3S.1.10",
+        "nombre": "Escuela Superior de Música"
+      },
+      {
+        "codigo": "3S.1.11",
+        "nombre": "Escuela para instructores de Música Siglo XXI"
+      },
+      {
+        "codigo": "3S.1.12",
+        "nombre": "Centro de Educación Artística (CEDART) Amado Nervo"
+      },
+      {
+        "codigo": "3S.1.13",
+        "nombre": "Escuela de Artes de Bellavista"
+      },
+      {
+        "codigo": "3S.2",
+        "nombre": "Investigación sobre el patrimonio cultural"
+      },
+      {
+        "codigo": "3S.2.1",
+        "nombre": "Catálogo de Patrimonio Cultural"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "2C",
+    "seccion_nombre": "PROGRAMACIÓN, ORGANIZACIÓN Y PRESUPUESTO",
+    "series": [
+      {
+        "codigo": "2C.1",
+        "nombre": "Disposiciones en materia de presupuesto y organización"
+      },
+      {
+        "codigo": "2C.1.1",
+        "nombre": "Juntas de Gobierno"
+      },
+      {
+        "codigo": "2C.2",
+        "nombre": "Programas y proyectos en materia de presupuesto anual"
+      },
+      {
+        "codigo": "2C.2.1",
+        "nombre": "Presupuesto basado en Resultados (PbR)"
+      },
+      {
+        "codigo": "2C.2.2",
+        "nombre": "Programa Anual de Adquisiciones"
+      },
+      {
+        "codigo": "2C.3",
+        "nombre": "Programas y proyectos en materia de organización"
+      },
+      {
+        "codigo": "2C.4",
+        "nombre": "Matriz de Indicadores para Resultados (MIR)"
+      },
+      {
+        "codigo": "2C.5",
+        "nombre": "Programa operativo anual (POA)"
+      },
+      {
+        "codigo": "2C.6",
+        "nombre": "Integración y dictamen de manuales, normas y lineamientos de procesos y procedimientos"
+      },
+      {
+        "codigo": "2C.7",
+        "nombre": "Análisis financiero y presupuestal"
+      },
+      {
+        "codigo": "2C.8",
+        "nombre": "Evaluación y control del ejercicio presupuestal"
+      },
+      {
+        "codigo": "2C.9",
+        "nombre": "Comité de Control y Desempeño Institucional (COCODI)"
+      },
+      {
+        "codigo": "2C.10",
+        "nombre": "Comité de Ética"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "3C",
+    "seccion_nombre": "RECURSOS HUMANOS",
+    "series": [
+      {
+        "codigo": "3C.1",
+        "nombre": "Expedientes del personal"
+      },
+      {
+        "codigo": "3C.1.1",
+        "nombre": "De base"
+      },
+      {
+        "codigo": "3C.1.2",
+        "nombre": "De confianza"
+      },
+      {
+        "codigo": "3C.1.3",
+        "nombre": "De contrato"
+      },
+      {
+        "codigo": "3C.2",
+        "nombre": "Servicio social y/o prácticas profesionales"
+      },
+      {
+        "codigo": "3C.3",
+        "nombre": "Nomina"
+      },
+      {
+        "codigo": "3C.4",
+        "nombre": "Incidencias"
+      },
+      {
+        "codigo": "3C.5",
+        "nombre": "Capacitación continua y desarrollo profesional del personal de áreas administrativas"
+      },
+      {
+        "codigo": "3C.6",
+        "nombre": "Comunicación y tramites con los Sindicatos"
+      },
+      {
+        "codigo": "3C.7",
+        "nombre": "Comisiones de trabajo en zonas foráneas"
+      },
+      {
+        "codigo": "3C.8",
+        "nombre": "Disposiciones en materia de recursos humanos"
+      },
+      {
+        "codigo": "3C.9",
+        "nombre": "Programas y proyectos en materia de recursos humanos"
+      },
+      {
+        "codigo": "3C.10",
+        "nombre": "Registro y control de puestos y plazas"
+      },
+      {
+        "codigo": "3C.11",
+        "nombre": "Afiliaciones al Instituto de Seguridad y Servicios Sociales de los trabajadores"
+      },
+      {
+        "codigo": "3C.12",
+        "nombre": "Jubilaciones y pensiones"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "4S",
+    "seccion_nombre": "PROGRAMAS Y PROYECTOS",
+    "series": [
+      {
+        "codigo": "4S.1",
+        "nombre": "Programa Sectorial de Arte y Cultura de Nayarit PSCAN"
+      },
+      {
+        "codigo": "4S.1.1",
+        "nombre": "SIRA"
+      },
+      {
+        "codigo": "4S.2",
+        "nombre": "Programas Federales"
+      },
+      {
+        "codigo": "4S.2.1",
+        "nombre": "Apoyo a Instituciones Estatales de Cultural (AIEC)"
+      },
+      {
+        "codigo": "4S.2.2",
+        "nombre": "Concursables (PROFEST)"
+      },
+      {
+        "codigo": "4S.3",
+        "nombre": "Programas Sociales"
+      },
+      {
+        "codigo": "4S.3.1",
+        "nombre": "Programa de Apoyos a las Culturas Municipales y Comunitarias (PACMyC)"
+      },
+      {
+        "codigo": "4S.3.2",
+        "nombre": "Programa de Estímulo a la Creación y Desarrollo Artístico (PECDA)"
+      },
+      {
+        "codigo": "4S.3.3",
+        "nombre": "Programa de Desarrollo Cultural Infantil (PDCI)"
+      },
+      {
+        "codigo": "4S.3.4",
+        "nombre": "Programa de Fomento a la Lectura y Literatura (PFLyY)"
+      },
+      {
+        "codigo": "4S.3.5",
+        "nombre": "Fondo Nacional para el Fomento de las Artesanías (FONART)"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "4C",
+    "seccion_nombre": "RECURSOS FINANCIEROS",
+    "series": [
+      {
+        "codigo": "4C.1",
+        "nombre": "Programas y proyectos en materia de recursos financieros y contabilidad gubernamental"
+      },
+      {
+        "codigo": "4C.2",
+        "nombre": "Registro, control y seguimiento del presupuesto asignado"
+      },
+      {
+        "codigo": "4C.3",
+        "nombre": "Fondo revolvente"
+      },
+      {
+        "codigo": "4C.4",
+        "nombre": "Viáticos y gastos de representación"
+      },
+      {
+        "codigo": "4C.5",
+        "nombre": "Comprobación de gastos"
+      },
+      {
+        "codigo": "4C.6",
+        "nombre": "Póliza de cheques"
+      },
+      {
+        "codigo": "4C.7",
+        "nombre": "Procedimientos sobre licitaciones"
+      },
+      {
+        "codigo": "4C.8",
+        "nombre": "Recuperación de gastos"
+      },
+      {
+        "codigo": "4C.9",
+        "nombre": "Ingresos"
+      },
+      {
+        "codigo": "4C.10",
+        "nombre": "Libros contables"
+      },
+      {
+        "codigo": "4C.11",
+        "nombre": "Registros contables (glosa)"
+      },
+      {
+        "codigo": "4C.12",
+        "nombre": "Ampliaciones del presupuesto"
+      },
+      {
+        "codigo": "4C.13",
+        "nombre": "Compras directas"
+      },
+      {
+        "codigo": "4C.14",
+        "nombre": "Garantías, fianzas y depósitos"
+      },
+      {
+        "codigo": "4C.15",
+        "nombre": "Conciliaciones"
+      },
+      {
+        "codigo": "4C.16",
+        "nombre": "Pago de derechos"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "5C",
+    "seccion_nombre": "RECURSOS MATERIALES",
+    "series": [
+      {
+        "codigo": "5C.1",
+        "nombre": "Subcomité de Adquisiciones, Arrendamientos y Servicios"
+      },
+      {
+        "codigo": "5C.2",
+        "nombre": "Inventario de bienes muebles"
+      },
+      {
+        "codigo": "5C.2.1",
+        "nombre": "Altas"
+      },
+      {
+        "codigo": "5C.2.2",
+        "nombre": "Bajas definitivas"
+      },
+      {
+        "codigo": "5C.2.3",
+        "nombre": "Transferencias"
+      },
+      {
+        "codigo": "5C.2.4",
+        "nombre": "Vales de resguardo personales"
+      },
+      {
+        "codigo": "5C.2.5",
+        "nombre": "Cédulas de registro de inventario"
+      },
+      {
+        "codigo": "5C.3",
+        "nombre": "Plantilla vehicular"
+      },
+      {
+        "codigo": "5C.3.1",
+        "nombre": "Control de combustibles"
+      },
+      {
+        "codigo": "5C.3.2",
+        "nombre": "Servicios de mantenimiento vehiculares"
+      },
+      {
+        "codigo": "5C.3.3",
+        "nombre": "Solicitudes de vehículos"
+      },
+      {
+        "codigo": "5C.4",
+        "nombre": "Arrendamientos y servicios"
+      },
+      {
+        "codigo": "5C.5",
+        "nombre": "Requisiciones de materiales y servicios"
+      },
+      {
+        "codigo": "5C.5.1",
+        "nombre": "Oficios de solicitud de materiales, tramites y servicios en general"
+      },
+      {
+        "codigo": "5C.6",
+        "nombre": "Validaciones de bienes muebles"
+      },
+      {
+        "codigo": "5C.7",
+        "nombre": "Seguros y fianzas"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "6C",
+    "seccion_nombre": "SERVICIOS GENERALES",
+    "series": [
+      {
+        "codigo": "6C.1",
+        "nombre": "Servicios básicos (energía eléctrica, agua, predial, etc.)"
+      },
+      {
+        "codigo": "6C.2",
+        "nombre": "Servicios especiales"
+      },
+      {
+        "codigo": "6C.2.1",
+        "nombre": "Mensajería y/o Paquetería"
+      },
+      {
+        "codigo": "6C.2.2",
+        "nombre": "Fotocopiado"
+      },
+      {
+        "codigo": "6C.2.3",
+        "nombre": "Estacionamiento"
+      },
+      {
+        "codigo": "6C.2.4",
+        "nombre": "Higiene y fumigación"
+      },
+      {
+        "codigo": "6C.2.5",
+        "nombre": "Solicitud de mantenimiento a bienes muebles e inmuebles"
+      },
+      {
+        "codigo": "6C.2.6",
+        "nombre": "Control y servicios en auditorios y salas"
+      },
+      {
+        "codigo": "6C.2.7",
+        "nombre": "Protección civil"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "7C",
+    "seccion_nombre": "TECNOLOGÍAS Y SERVICIOS DE LA INFORMACIÓN",
+    "series": [
+      {
+        "codigo": "7C.1",
+        "nombre": "Servicios informáticos"
+      },
+      {
+        "codigo": "7C.1.1",
+        "nombre": "Asistencia técnica y recomendaciones"
+      },
+      {
+        "codigo": "7C.1.2",
+        "nombre": "Mantenimiento preventivo y correctivo de equipos de cómputo"
+      },
+      {
+        "codigo": "7C.2",
+        "nombre": "Página web institucional"
+      },
+      {
+        "codigo": "7C.3",
+        "nombre": "Administración de correos electrónicos oficiales"
+      },
+      {
+        "codigo": "7C.4",
+        "nombre": "Programas y proyectos en materia de informática"
+      },
+      {
+        "codigo": "7C.5",
+        "nombre": "Redes de comunicación de datos y voz"
+      },
+      {
+        "codigo": "7C.6",
+        "nombre": "Seguridad informática"
+      },
+      {
+        "codigo": "7C.7",
+        "nombre": "Desarrollo de sistemas"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "8C",
+    "seccion_nombre": "GESTION Y ADMINISTRACIÓN DOCUMENTAL",
+    "series": [
+      {
+        "codigo": "8C.1",
+        "nombre": "Disposiciones, programas y proyectos en materia archivística"
+      },
+      {
+        "codigo": "8C.2",
+        "nombre": "Instrumentos de planeación y programación en materia archivística"
+      },
+      {
+        "codigo": "8C.2.1",
+        "nombre": "Programa Anual de Desarrollo Archivístico"
+      },
+      {
+        "codigo": "8C.2.2",
+        "nombre": "Manuales institucionales de procedimientos archivísticos"
+      },
+      {
+        "codigo": "8C.3",
+        "nombre": "Elaboración, registro y validación de Instrumentos de control y consulta"
+      },
+      {
+        "codigo": "8C.3.1",
+        "nombre": "Cuadro general de clasificación archivística"
+      },
+      {
+        "codigo": "8C.3.2",
+        "nombre": "Catálogo de disposición documental"
+      },
+      {
+        "codigo": "8C.3.3",
+        "nombre": "Guía de archivo documental"
+      },
+      {
+        "codigo": "8C.4",
+        "nombre": "Coordinación de Archivos"
+      },
+      {
+        "codigo": "8C.4.1",
+        "nombre": "Con los titulares de las unidades administrativas"
+      },
+      {
+        "codigo": "8C.4.2",
+        "nombre": "Con las áreas operativas"
+      },
+      {
+        "codigo": "8C.4.3",
+        "nombre": "Asesoría, asistencia técnica y capacitación"
+      },
+      {
+        "codigo": "8C.5",
+        "nombre": "Grupo Interdisciplinario de Archivos"
+      },
+      {
+        "codigo": "8C.5.1",
+        "nombre": "Convocatorias y sesiones de trabajo"
+      },
+      {
+        "codigo": "8C.5.2",
+        "nombre": "Seguimiento de acuerdos"
+      },
+      {
+        "codigo": "8C.6",
+        "nombre": "Unidad de correspondencia/ oficialía de partes"
+      },
+      {
+        "codigo": "8C.6.1",
+        "nombre": "Registro y control de correspondencia recibida"
+      },
+      {
+        "codigo": "8C.6.2",
+        "nombre": "Registro y control de correspondencia enviada"
+      },
+      {
+        "codigo": "8C.7",
+        "nombre": "Archivo de trámite"
+      },
+      {
+        "codigo": "8C.7.1",
+        "nombre": "Inventarios documentales"
+      },
+      {
+        "codigo": "8C.7.2",
+        "nombre": "Transferencias primarias"
+      },
+      {
+        "codigo": "8C.7.3",
+        "nombre": "Consulta y préstamo de expedientes de trámite"
+      },
+      {
+        "codigo": "8C.7.4",
+        "nombre": "Control y resguardo de documentos clasificados y/o reservados"
+      },
+      {
+        "codigo": "8C.7.5",
+        "nombre": "Procedimientos de baja documental de comprobación administrativa inmediata y de apoyo informativo"
+      },
+      {
+        "codigo": "8C.8",
+        "nombre": "Archivo de concentración"
+      },
+      {
+        "codigo": "8C.8.1",
+        "nombre": "Inventarios documentales"
+      },
+      {
+        "codigo": "8C.8.2",
+        "nombre": "Transferencias primarias"
+      },
+      {
+        "codigo": "8C.8.3",
+        "nombre": "Transferencias secundarias"
+      },
+      {
+        "codigo": "8C.8.4",
+        "nombre": "Consulta y préstamo de expedientes de concentración"
+      },
+      {
+        "codigo": "8C.8.5",
+        "nombre": "Baja documental"
+      },
+      {
+        "codigo": "8C.9",
+        "nombre": "Archivo histórico"
+      },
+      {
+        "codigo": "8C.9.1",
+        "nombre": "Políticas y estrategias de preservación documental"
+      },
+      {
+        "codigo": "8C.9.2",
+        "nombre": "Inventarios documentales"
+      },
+      {
+        "codigo": "8C.9.3",
+        "nombre": "Transferencias secundarias ingresadas"
+      },
+      {
+        "codigo": "8C.9.4",
+        "nombre": "Consulta y préstamo de expedientes al público"
+      },
+      {
+        "codigo": "8C.10",
+        "nombre": "Traslados por fusión, extinción o cambio de adscripción de las unidades administrativas"
+      },
+      {
+        "codigo": "8C.11",
+        "nombre": "Siniestros documentales"
+      },
+      {
+        "codigo": "8C.12",
+        "nombre": "Tramites, comunicaciones y reuniones de trabajo con el Archivo General del Estado"
+      },
+      {
+        "codigo": "8C.13",
+        "nombre": "Comunicación y relaciones con el Archivo General de la Nación"
+      },
+      {
+        "codigo": "8C.14",
+        "nombre": "Inscripción y refrendo en el Registro Nacional de Archivos"
+      },
+      {
+        "codigo": "8C.15",
+        "nombre": "Censos e información estadística"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "9C",
+    "seccion_nombre": "TRANSPARENCIA Y ACCESO A LA INFORMACIÓN",
+    "series": [
+      {
+        "codigo": "9C.1",
+        "nombre": "Disposiciones y programas en materia de trasparencia y acceso a la información"
+      },
+      {
+        "codigo": "9C.2",
+        "nombre": "Obligaciones de transparencia"
+      },
+      {
+        "codigo": "9C.2.1",
+        "nombre": "Verificaciones"
+      },
+      {
+        "codigo": "9C.2.2",
+        "nombre": "Cargas de información de las unidades administrativas en la Plataforma Nacional de Transparencia (PNT)"
+      },
+      {
+        "codigo": "9C.2.3",
+        "nombre": "Monitoreo de cumplimiento sobre cargas en la Plataforma Nacional de Transparencia (PNT)"
+      },
+      {
+        "codigo": "9C.2.4",
+        "nombre": "Denuncias ciudadanas"
+      },
+      {
+        "codigo": "9C.2.5",
+        "nombre": "Recursos de revisión"
+      },
+      {
+        "codigo": "9C.3",
+        "nombre": "Sesiones del comité de transparencia"
+      },
+      {
+        "codigo": "9C.3.1",
+        "nombre": "Sesiones ordinarias"
+      },
+      {
+        "codigo": "9C.3.2",
+        "nombre": "Sesiones extraordinarias"
+      },
+      {
+        "codigo": "9C.4",
+        "nombre": "Atención a solicitudes de acceso a la información"
+      },
+      {
+        "codigo": "9C.4.1",
+        "nombre": "Respuesta a solicitudes por incompetencia"
+      },
+      {
+        "codigo": "9C.5",
+        "nombre": "Informes bimestrales"
+      },
+      {
+        "codigo": "9C.6",
+        "nombre": "Informes anuales"
+      },
+      {
+        "codigo": "9C.7",
+        "nombre": "Índice de expedientes clasificados como reservados"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "10C",
+    "seccion_nombre": "PROTECCIÓN DE DATOS PERSONALES",
+    "series": [
+      {
+        "codigo": "10C.1",
+        "nombre": "Disposiciones, programas y proyectos en materia de protección de datos personales"
+      },
+      {
+        "codigo": "10C.2",
+        "nombre": "Avisos de privacidad"
+      },
+      {
+        "codigo": "10C.3",
+        "nombre": "Solicitudes de Acceso, Rectificación, Cancelación u Oposición (ARCO) de datos personales"
+      },
+      {
+        "codigo": "10C.4",
+        "nombre": "Denuncias ciudadanas"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "11C",
+    "seccion_nombre": "COMUNICACIÓN SOCIAL",
+    "series": [
+      {
+        "codigo": "11C.1",
+        "nombre": "Programas, proyectos y políticas en materia de comunicación social"
+      },
+      {
+        "codigo": "11C.2",
+        "nombre": "Política de comunicación social"
+      },
+      {
+        "codigo": "11C.3",
+        "nombre": "Estrategia de comunicación social"
+      },
+      {
+        "codigo": "11C.4",
+        "nombre": "Desarrollo y difusión de las campañas publicitarias, comunicados e informes gubernamentales"
+      },
+      {
+        "codigo": "11C.5",
+        "nombre": "Gestiones de pagos de servicios de comunicación social y publicidad"
+      },
+      {
+        "codigo": "11C.6",
+        "nombre": "Actos y eventos oficiales"
+      },
+      {
+        "codigo": "11C.7",
+        "nombre": "Material multimedia institucional"
+      },
+      {
+        "codigo": "11C.8",
+        "nombre": "Publicidad institucional"
+      },
+      {
+        "codigo": "11C.9",
+        "nombre": "Boletines de prensa institucional"
+      },
+      {
+        "codigo": "11C.10",
+        "nombre": "Atención a agencias periodísticas, de noticias, reporteros, cadenas televisivas y otros medios de comunicación"
+      },
+      {
+        "codigo": "11C.11",
+        "nombre": "Entrevistas para medios"
+      },
+      {
+        "codigo": "11C.12",
+        "nombre": "Boletines informativos para medios"
+      },
+      {
+        "codigo": "11C.13",
+        "nombre": "Notas para medios"
+      },
+      {
+        "codigo": "11C.14",
+        "nombre": "Encuestas de opinión"
+      },
+      {
+        "codigo": "11C.15",
+        "nombre": "Comparecencias"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "12C",
+    "seccion_nombre": "CONTROL Y AUDITORÍA",
+    "series": [
+      {
+        "codigo": "12C.1",
+        "nombre": "Auditorías y verificaciones"
+      },
+      {
+        "codigo": "12C.2",
+        "nombre": "Quejas y/o denuncias"
+      },
+      {
+        "codigo": "12C.3",
+        "nombre": "Procedimientos de entrega-recepción"
+      },
+      {
+        "codigo": "12C.3.1",
+        "nombre": "Entrega-recepción constitucional"
+      },
+      {
+        "codigo": "12C.3.2",
+        "nombre": "Entrega-recepción ordinaria"
+      },
+      {
+        "codigo": "12C.4",
+        "nombre": "Procedimientos de transferencia"
+      },
+      {
+        "codigo": "12C.5",
+        "nombre": "Resoluciones de expedientes de presunta responsabilidad administrativa"
+      },
+      {
+        "codigo": "12C.6",
+        "nombre": "Resoluciones respecto a recursos de revocación"
+      },
+      {
+        "codigo": "12C.7",
+        "nombre": "Actividades, procesos y resoluciones respecto de la autoridad Investigadora"
+      },
+      {
+        "codigo": "12C.8",
+        "nombre": "Actividades, procesos y resoluciones respecto de la autoridad Substanciadora"
+      },
+      {
+        "codigo": "12C.9",
+        "nombre": "Actividades, procesos y resoluciones respecto de la autoridad Resolutora"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "13C",
+    "seccion_nombre": "PLANEACIÓN, INFORMACIÓN, EVALUACIÓN Y POLÍTICAS",
+    "series": [
+      {
+        "codigo": "13C.1",
+        "nombre": "Estudios y análisis especializados"
+      },
+      {
+        "codigo": "13C.2",
+        "nombre": "Informes de Labores oficiales"
+      },
+      {
+        "codigo": "13C.3",
+        "nombre": "Informe de gobierno"
+      },
+      {
+        "codigo": "13C.4",
+        "nombre": "Seguimiento y evaluación de políticas públicas"
+      },
+      {
+        "codigo": "13C.5",
+        "nombre": "Seguimiento de información en medios de comunicación"
+      },
+      {
+        "codigo": "13C.6",
+        "nombre": "Planes, programas y estrategias"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "14C",
+    "seccion_nombre": "DOCUMENTOS ADMINISTRATIVOS",
+    "series": [
+      {
+        "codigo": "14C.1",
+        "nombre": "Constancias"
+      },
+      {
+        "codigo": "14C.2",
+        "nombre": "Circulares/Memorándums"
+      },
+      {
+        "codigo": "14C.3",
+        "nombre": "Informe de actividades simples"
+      },
+      {
+        "codigo": "14C.4",
+        "nombre": "Convocatorias simples"
+      },
+      {
+        "codigo": "14C.5",
+        "nombre": "Comunicación interna que no requiere llevar a cabo un trámite o contestación"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "15C",
+    "seccion_nombre": "COMUNICACIONES Y RELACIONES INSTITUCIONALES",
+    "series": [
+      {
+        "codigo": "15C.1",
+        "nombre": "Con el sector público"
+      },
+      {
+        "codigo": "15C.1.1",
+        "nombre": "Recepción y vinculación de trámites y solicitudes a quien corresponde la atención"
+      },
+      {
+        "codigo": "15C.2",
+        "nombre": "Con el sector privado"
+      },
+      {
+        "codigo": "15C.3",
+        "nombre": "Con el sector social"
+      },
+      {
+        "codigo": "15C.4",
+        "nombre": "Con el sector académico"
+      }
+    ]
+  },
+  {
+    "seccion_codigo": "16C",
+    "seccion_nombre": "EVENTOS Y REUNIONES DE TRABAJO",
+    "series": [
+      {
+        "codigo": "16C.1",
+        "nombre": "Documentos generados en reuniones y eventos de trabajo"
+      }
+    ]
+  }
+]
